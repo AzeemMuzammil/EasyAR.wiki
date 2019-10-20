@@ -1,0 +1,3 @@
+# Summary of the Project
+
+Our project focuses on using Augmented Reality to spot defects in IoT enabled devices in a smart home. Since this is a prototype the project focuses only on home automation systems. But this can be expanded to various other contexts like spot defects in vehicles and machines. The IoT enabled device will send a message of defects to the backend which will then be sent to the user’s mobile phone. Next, he can use the app to scan and spot the defect more precisely.
